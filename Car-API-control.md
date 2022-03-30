@@ -1,4 +1,3 @@
-# Car API control
 As a developer, I want to be able to control the car using an API. 
 ## Functional requirements
 - The system shall provide a way of controlling the car through serial in the emulator.
