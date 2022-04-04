@@ -24,4 +24,4 @@ Date: 2022-04-04
 - Meeting online Tuesday 1pm
 	- Start working on obstacle avoidance assignment
 
-# Entry: 02
+# Entry: 03
