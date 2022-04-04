@@ -23,3 +23,5 @@ Date: 2022-04-04
 	- Liam and Erik fixes the GUI for app
 - Meeting online Tuesday 1pm
 	- Start working on obstacle avoidance assignment
+
+# Entry: 02
