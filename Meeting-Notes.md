@@ -1,4 +1,4 @@
-# Entry: 03
+## Entry: 03
 Date: 2022-04-05
 ##### Agenda
 - Attendance
@@ -12,7 +12,7 @@ Date: 2022-04-05
 - TA meeting plan
 	- Created a couple slides for the meeting
 
-# Entry: 02
+## Entry: 02
 Date: 2022-04-04
 ##### Agenda
 - Attendance
@@ -31,7 +31,7 @@ Date: 2022-04-04
 - Meeting online Tuesday 1pm
 	- Start working on obstacle avoidance assignment
 
-# Entry: 01
+## Entry: 01
 Date: 2022-03-30  
 Agenda: Creating the Milestones  
 Attendance: Albin, Liam, Felix, Sepehr, Erik  
