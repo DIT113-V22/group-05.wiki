@@ -1,9 +1,16 @@
-# Entry: 01
-Date: 2022-03-30  
-Agenda: Creating the Milestones  
-Attendance: Albin, Liam, Felix, Sepehr, Erik  
+# Entry: 03
+Date: 2022-04-05
+##### Agenda
+- Attendance
+- Plan meeting with TAs
+- Milestones due date
+- Other questions?
 
-Today we met at Lindholmen campus. We created all the milestones and will publish them on the wiki.  
+##### Notes
+- Everyone is attending todays meeting. 
+- Basic obstacle avoidance, car control (API) and GUI for app will be done by the 20th.
+- TA meeting plan
+	- Created a couple slides for the meeting
 
 # Entry: 02
 Date: 2022-04-04
@@ -24,4 +31,9 @@ Date: 2022-04-04
 - Meeting online Tuesday 1pm
 	- Start working on obstacle avoidance assignment
 
-# Entry: 03
+# Entry: 01
+Date: 2022-03-30  
+Agenda: Creating the Milestones  
+Attendance: Albin, Liam, Felix, Sepehr, Erik  
+
+Today we met at Lindholmen campus. We created all the milestones and will publish them on the wiki.  
