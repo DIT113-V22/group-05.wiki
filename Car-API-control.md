@@ -6,8 +6,15 @@ The car will be able to move forward, backwards, left and right and be able to s
 - The system shall be able to connect through the android app to the simulated car to give commands.
 - The GUI shall provide the user with functionality to drive the car.
 - The system shall provide the user with a graphical interface for controlling the car.
+- The system shall be able to activate cruise control on the car.
+- The system shall provide a function for overriding the safety features.
+- The system shall possess a gauge to control speed of the car.
+- The system shall be able to activate breaks on the car.
+- The system shall provide the user with a way to reactivate the engine after it has been turned off after a big collision.
 
 ## Non-functional requirements
 - The system shall respond to a movement command within one second.
 - The system shall have smooth transitions between different commands.
-- The system shall be able to communicate through the android app to the semi the car in less than a second for each command.
+- The system shall be able to communicate through the android app to the semi the car in less than a second 
+for each command.
+- The system shall have add-on functionality that clearly states its use in English.
