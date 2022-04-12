@@ -1,5 +1,5 @@
 ## Summary
-the simulated car will have extra functionality being Cruise control, overriding safety features, speed gauge, change movement buttons to a joystick,
+the simulated car will have extra functionality being Cruise control, overriding safety features, speed gauge, change movement buttons to a joystick.
 ## Functional requirements
 - The car shall be able to activate cruise control.
 - The car shall be able to activate override safety features.
