@@ -1,5 +1,5 @@
 ## Summary
-the simulator car will be able to stop itself when it's going to make a collision because it keeps on moving forward to hit something or moving backwards to get something.
+The emulated car will be able to stop itself when it's going to make a collision because it keeps on moving forward to hit something or moving backwards to get something.
 ## Functional requirements
 - The car shall stop within a predefined distance from the object.
 - The car must stop without fail every time.
