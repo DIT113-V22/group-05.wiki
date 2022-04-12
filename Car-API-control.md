@@ -8,3 +8,4 @@ The car will be able to move forward, backwards, left and right and be able to s
 ## Non-functional requirements
 - The system shall respond to a movement command within one second.
 - The system shall have smooth transitions between different commands.
+- The system shall be able to communicate through the android app to the semi the car in less than a second for each command.
