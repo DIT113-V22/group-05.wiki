@@ -1,4 +1,6 @@
-As a user I want to be able to follow another car within safe distance without having to give steering inputs.
+## Summary
+The will be able to follow another moving car at a set distance. If the moving car stops, so should the car that's following. 
+
 ## Functional requirements
 - The car shall be able to activate a follow mode.
 - The car shall be able to use its camera to recognize the car to be followed.
