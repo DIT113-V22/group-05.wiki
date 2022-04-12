@@ -1,3 +1,4 @@
+## Summary
 As a developer I want the car to either back up or move forward to avoid an incoming object.
 ## Functional requirements
 - The car shall be able to back up when an object is approaching.
