@@ -3,6 +3,7 @@ The car will be able to move forward, backwards, left and right and be able to s
 ## Functional requirements
 - The system shall provide a way of controlling the car through serial in the emulator.
 - The system shall be able to register and perform “Left”, “Right”, “Forward”, “Backwards”, and “Stop”.
+- The system shall be able to connect through the android app to the simulated car to give commands.
 
 ## Non-functional requirements
 - The system shall respond to a movement command within one second.
