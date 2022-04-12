@@ -12,3 +12,5 @@ The car will be able to move forward, backwards, left and right and be able to s
 - The system shall have smooth transitions between different commands.
 - The system shall be able to communicate through the android app to the emulated car in less than a second 
 for each command.
+## Issues connected with this milestone
+https://github.com/DIT113-V22/group-05/milestone/2
