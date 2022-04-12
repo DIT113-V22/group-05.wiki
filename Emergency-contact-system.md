@@ -5,3 +5,4 @@ As a user I want the car to automatically contact someone in case I crash.
 ## Non-functional requirements
 - The system shall contact emergency services 15 seconds after the time of accident.
 - The system shall allow the user to cancel the emergency call withi n 15 seconds after the crash. 
+## Issues connected with this milestone
