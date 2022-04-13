@@ -1,8 +1,8 @@
-As a user I want the car to automatically contact someone in case I crash.
+The system will provide a user with automatic emergency contact responses in case of a major accident. These responses will be cancelable if the user deems it not necessary.
 ## Functional requirements
 - The system shall send an email/sms to the emergency services in case of a serious accident.
 - The system shall provide the user with a way to cancel the message to the emergency services if the user chooses to do so.
 ## Non-functional requirements
 - The system shall contact emergency services 15 seconds after the time of accident.
-- The system shall allow the user to cancel the emergency call withi n 15 seconds after the crash. 
+- The system shall allow the user to cancel the emergency call within 15 seconds after the crash. 
 ## Issues connected with this milestone
