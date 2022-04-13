@@ -1,5 +1,5 @@
 ## Summary
-As a developer I want the car to either back up or move forward to avoid an incoming object.
+The system will avoid objects by backing up or moving forward meaning it can avoid moving objects to an extent.
 ## Functional requirements
 - The car shall be able to back up when an object is approaching.
 - The car shall be able to drive forwards when an object is approaching.
