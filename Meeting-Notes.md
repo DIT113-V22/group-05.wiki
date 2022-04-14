@@ -12,6 +12,7 @@ Date: 2022-04-14
 		- The five attending members decided to change to Java for the app.
 	- We will design app screens using a program like figma.com
 - 'Basic obstacle avoidance' and a majority of 'car control' milestone should be done by the 21st. 
+- Optional meeting on the 19th to work together at campus.
 
 ## Entry: 03
 Date: 2022-04-05
