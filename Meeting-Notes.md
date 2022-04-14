@@ -1,3 +1,18 @@
+## Entry: 04
+Date: 2022-04-14
+##### Agenda
+- Attendance
+- Erik has some points to discuss
+- Discuss what to complete by Wednesday (21st)
+
+##### Notes
+- Albin, Erik, Felix, Sepehr and Liam are attending this meeting.\
+- Eriks points:
+	- Change from kotlin to java on android app?
+		- The five attending members decided to change to Java for the app.
+	- We will design app screens using a program like figma.com
+- 'Basic obstacle avoidance' and a majority of 'car control' milestone should be done by the 21st. 
+
 ## Entry: 03
 Date: 2022-04-05
 ##### Agenda
