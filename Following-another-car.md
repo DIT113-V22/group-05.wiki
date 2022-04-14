@@ -7,5 +7,5 @@ The will be able to follow another moving car at a set distance. If the moving c
 - The car shall follow the car smoothly so that the driver in the following car has an enjoyable ride.
 ## Non-functional requirements
 - The car shall maintain a predefined distance behind the car that it is following.
-- The car shall never be closer than 3 meters to the car that it is following.
+- The car shall never be closer more than 3 meters to the car that it is following.
 ## Issues connected with this milestone
