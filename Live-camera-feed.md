@@ -1,5 +1,5 @@
 ## Summary
-The android app will have a camera feed added to it. The camera feed will give you a first person's perspective for the simulated car.
+The android app will have a camera feed added to it. The camera feed will give you a first person's perspective from the simulated car.
 ## Functional requirements
 - The car shall send a camera feed to the app.
 - The app shall display the camera feed from the car.
