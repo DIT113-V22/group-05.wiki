@@ -1,3 +1,19 @@
+## Entry 5 
+
+Present: Albin, Erik, Liam, Sepehr, Ossian
+Agenda: 
+- [ ] Finish sprint 1 by friday
+	- [ ] Finish the basics of the app 
+		Work on this: Albin, Erik
+	- [ ] Connect MQTT 
+		Work on this: Felix
+	- [ ] More advanced obstacle avoidance 
+		Work on this: Liam, Ossian  
+	- [ ] Stop button functionality
+		Work on this: Sepehr 
+
+ Notes: Albin Karlsson 
+
 ## Entry: 04
 Date: 2022-04-14
 ##### Agenda
