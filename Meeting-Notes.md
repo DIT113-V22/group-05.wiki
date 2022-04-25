@@ -1,9 +1,12 @@
 ## Entry 6
 Date: 2022-04-25
 
+##### Agenda
+- How to go forward coming week.
+
 Present: Albin, Erik, Liam, Sepehr, Ossian, Felix
 
-##### Agenda:
+##### Notes:
 - [ ] Starting on Sprint 2
 	- [ ] Joystick functionality, gauge control.
 		Work on this: Albin
