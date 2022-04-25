@@ -1,7 +1,7 @@
 ## Entry 6
 
 Present: Albin, Erik, Liam, Sepehr, Ossian, Felix
-Date: 2022-04-25
+## Date: 2022-04-25
 Agenda: 
 - [ ] Starting on Sprint 2
 	- [ ] Joystick functionality, gauge control.
