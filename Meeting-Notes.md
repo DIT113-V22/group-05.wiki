@@ -1,3 +1,20 @@
+## Entry 6
+
+Present: Albin, Erik, Liam, Sepehr, Ossian, Felix
+Date: 2022-04-25
+Agenda: 
+- [ ] Starting on Sprint 2
+	- [ ] Joystick functionality, gauge control.
+		Work on this: Albin
+	- [ ] Design of app.
+		Work on this: Ossian
+	- [ ] Activate/Deactivate breaks.
+		Work on this: Felix
+	- [ ] Basic emergency contact system.
+		Work on this: Sepehr, Erik
+
+ Notes: Erik Lindmaa
+
 ## Entry 5 
 
 Present: Albin, Erik, Liam, Sepehr, Ossian
