@@ -1,3 +1,18 @@
+## Entry 7
+date: 2022-04-27
+-all participate
+
+Review the different issues that we all split up to do for sprint to.
+Shared what we did
+
+Fix the gitignore issue with not getting rid of vscode folder.
+
+Agreed to create another issue for when the car loses connection
+
+Decided on a color scheme is below
+
+
+
 ## Entry 6
 Date: 2022-04-25
 
