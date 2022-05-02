@@ -1,3 +1,29 @@
+## Entry 8
+Date: 2022-05-02
+Attendance: Albin, Erik, Liam, Sepehr, Ossian, Felix
+
+**Sepehr:**
+Sepehr is working on a registration feature right now, the branch is called "Registration", he will also add issues to the milestone. It will be associated with the emergency system milestone. 
+
+**Erik:**
+The emergency feature, adding an emergency contact, adding an SQL light database (it works like an arrayList). He will be assisted by Felix and Sepehr. 
+
+
+**Albin:** 
+Implement "lastWill" method for the car. When the car loses its connection to the MQTT it will have a behaviour. If the car will lose its connection then we want the car to have a behavior so it drives to safety or slowly stops.  
+
+**Ossian:** 
+IDE isn't working, need to reinstall it. Been studying on the joystick, should be able to implement it once the ide is working again. 
+
+**Felix:** 
+Felix has been working on a button so the user can turn on and off the automatic stop feature (when for example parking the car, the user will want the full control of the car). He will assist Erik with the emergency feature. 
+
+**Liam:** 
+Infrared sensors on each side of the car. He has a difficulty adding the ultrasound sensors. There are blind spots at the edges of the car. He will add behaviour to the sensors. This branch is called "incoming avoidance".  
+
+
+ Notes: Albin Karlsson
+
 ## Entry 7
 date: 2022-04-27
 -all participate
