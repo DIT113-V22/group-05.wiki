@@ -37,7 +37,7 @@ Agreed to create another issue for when the car loses connection
 
 Decided on a color scheme is below
 
-
+![firefox_Kjt21KEni0](https://user-images.githubusercontent.com/101330774/166686718-0f8e0281-d114-4a1d-861b-510f17fffbc4.png)
 
 ## Entry 6
 Date: 2022-04-25
