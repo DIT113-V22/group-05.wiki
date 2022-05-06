@@ -10,3 +10,5 @@ The system will provide a user with automatic emergency contact responses in cas
 - The system shall contact emergency services 15 seconds after the time of accident.
 - The system shall allow the user to cancel the emergency call within 30 seconds after the emergency services has been contacted. 
 ## Issues connected with this milestone
+
+https://github.com/DIT113-V22/group-05/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Emergency+contact+system%22
