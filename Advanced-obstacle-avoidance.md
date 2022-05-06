@@ -1,7 +1,10 @@
 ## Summary
-The emulated car will automatically avoid obstacles appearing on the current path while keeping as close as possible to the set route towards the target destination.
+The emulated car will automatically avoid obstacles appearing on the current path while keeping as close as possible to the set route towards the target Destination. It will also avoid incoming objects from inside.
 ## Functional requirements
-- The car shall return to the predesignated path after avoiding obstacles.
+- if the car is moving forward when obstacle starts coming towards the car front it will move backwards then swerve right or left to move out of the obstacles way if it continues to come towards the car.
+- If the car is moving for when an obstacle starts coming towards the car back it will move forward then swerve right or left to move out of the obstacle way if it continues to come towards the car.
+- If an obstacle comes towards the cars besides it will make a quick movement to move the position of the car out of the way of the object that is coming towards it
 ## Non-functional requirements
-- The car shall not make too much of a deviation from the path.
+- after the car has made a swerve right or left to avoid an object the angle of the car will return back to moving forward or backwards exactly depending on if the car avoided going backwards or going forwards.
+- If an incoming obstacle comes towards the side of the car the car will keep on moving to avoid that obstacle when it no longer registers the obstacle by the sensor the car will continue to move or a second or two to ensure it has avoided the obstacle.
 ## Issues connected with this milestone
