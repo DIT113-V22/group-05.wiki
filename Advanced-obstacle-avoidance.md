@@ -11,3 +11,4 @@ The emulated car will automatically avoid obstacles appearing on the current pat
 - If an incoming obstacle comes towards the side of the car the car will keep on moving to avoid that obstacle when it no longer registers the obstacle by the sensor the car will continue to move or a second or two to ensure it has avoided the obstacle.
 - The car will be able to register if it's in a big collision
 ## Issues connected with this milestone
+https://github.com/DIT113-V22/group-05/milestone/6
