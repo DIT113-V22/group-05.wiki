@@ -1,5 +1,5 @@
 ## Entry 9
-Date: 2022-05-02
+Date: 2022-05-09
 Attendance: Albin, Erik, Liam, Sepehr, Ossian, Felix
 
 Liam working on adding more sensors, incoming avoidance functionality.
