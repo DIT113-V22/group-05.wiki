@@ -1,3 +1,21 @@
+## Entry 9
+Date: 2022-05-02
+Attendance: Albin, Erik, Liam, Sepehr, Ossian, Felix
+
+Liam working on adding more sensors, incoming avoidance functionality.
+
+Felix will be working on crash detection and speedometer
+
+Albin figuring out joystick the delay issue with joystick and will get started on a map.
+
+Erik is adding new file structure to the app, implementing the new code for the camera and fixing API 32 issue.
+
+Erik and Sepehr will work on trying to implement Sepehrs code for the menu on Tuesday 2022-05-09. Starting at 13:00.
+
+
+
+ Notes: Erik Lindmaa
+
 ## Entry 8
 Date: 2022-05-02
 Attendance: Albin, Erik, Liam, Sepehr, Ossian, Felix
