@@ -7,8 +7,9 @@ The simulated car will have extra functionality being cruise control, overriding
 - The system shall allow the driver to activate the breaks.
 - The system be able to reactivate the engine after it has been turned off, due to a big collision.
 - The system shall provide the driver with a speedometer that shows the movement speed of the car in real time.
+- The systems speedometer shall show the speed in km/h
 ## Non-functional requirements
 - The system shall have add-on functionality that clearly states its use in English.
-- The systems speedometer shall show the speed in km/h with an accuracy of at least 1 decimal.
+
 ## Issues connected with this milestone
 https://github.com/DIT113-V22/group-05/milestone/2
