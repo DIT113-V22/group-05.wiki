@@ -6,6 +6,7 @@ The simulated car will have extra functionality being cruise control, overriding
 - The system shall provide gauge to control on the user interface so that the driver manually can set the speed.
 - The system shall allow the driver to activate the breaks.
 - The system be able to reactivate the engine after it has been turned off, due to a big collision.
+- The system shall provide the driver with a speedometer that shows the movement speed of the car in real time.
 ## Non-functional requirements
 - The system shall have add-on functionality that clearly states its use in English.
 ## Issues connected with this milestone
