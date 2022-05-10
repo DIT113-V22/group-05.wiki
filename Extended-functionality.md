@@ -9,5 +9,6 @@ The simulated car will have extra functionality being cruise control, overriding
 - The system shall provide the driver with a speedometer that shows the movement speed of the car in real time.
 ## Non-functional requirements
 - The system shall have add-on functionality that clearly states its use in English.
+- The systems speedometer shall show the speed in km/h.
 ## Issues connected with this milestone
 https://github.com/DIT113-V22/group-05/milestone/2
