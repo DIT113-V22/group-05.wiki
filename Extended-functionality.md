@@ -1,11 +1,11 @@
 ## Summary
 The simulated car will have extra functionality being cruise control, overriding safety features and speed gauge. The movement buttons will be changed to a joystick.
 ## Functional requirements
-- The car shall be able to activate cruise control.
-- The car shall be able to activate override safety features.
-- The car shall possess gauge to control speed of car.
-- The car shall be able to activate breaks.
-- The car shall be able to reactivate engine after turned off After a Strong collision.
+- The system shall provide a way for the driver to activate cruise control.
+- The system shall allow the user to turn the safety features on and off.
+- The system shall provide gauge to control on the user interface so that the driver manually can set the speed.
+- The system shall allow the driver to activate the breaks.
+- The system be able to reactivate the engine after it has been turned off, due to a big collision.
 ## Non-functional requirements
 - The system shall have add-on functionality that clearly states its use in English.
 ## Issues connected with this milestone
