@@ -8,4 +8,4 @@ The system will avoid objects by backing up or moving forward meaning it can avo
 - The car shall begin to make avoidant measures when the car registered as something at 80 distance.
 - The car will speed up as an object gets closer to.
 ## Issues connected with this milestone
-https://github.com/DIT113-V22/group-05/milestone/3
+[Moderate Obstacle Avoidance Issues](https://github.com/DIT113-V22/group-05/issues?q=is%3Aissue+milestone%3A%22Moderate+obstacle+avoidance%22+is%3Aopen)
