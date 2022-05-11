@@ -12,4 +12,4 @@ The simulated car will have extra functionality being cruise control, overriding
 - The system shall have add-on functionality that clearly states its use in English.
 
 ## Issues connected with this milestone
-https://github.com/DIT113-V22/group-05/milestone/2
+https://github.com/DIT113-V22/group-05/milestone/5
