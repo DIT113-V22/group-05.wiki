@@ -1,3 +1,24 @@
+## 📝Entry 10
+Date: 2022-05-11
+
+Attendance: Albin, Erik, Liam, Sepehr, Ossian, Felix, Maja Linder(TA), Alexandre Rancati-Palmer(TA)
+
+**Presentation:**
+
+We showed the new joystick and explained how it worked. 
+We demonstrated the new emergency contact feature and explained the use of SQlite, the current limitation of not being able to send emails yet and the lack of formating checks.
+We also showed the vehicle's new default safety feature of backing up after a near crash.
+
+**Discussion:**
+
+We expressed our wish to focus on design and fine tuning for the rest of the week without objections from the TAs.
+Alexandre advised adding and expanding on user registration as the current design is lacking in coherence.
+
+**Final words and advice:**
+
+Overall the work thus far was considered very good, although alexandre stresses the use of concrete terminology and avoidance of assumptions in all things.
+In regards to the lag issue no extensive help can be offered but the advice is to limit the intake of data from the vehicle for when it is needed and look out for possible memory leaks.
+
 ## 📝Entry 9
 Date: 2022-05-09
 Attendance: Albin, Erik, Liam, Sepehr, Ossian, Felix
