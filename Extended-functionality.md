@@ -14,4 +14,4 @@ The simulated car and associated app will have extra functionality such as cruis
 
 
 ## Issues connected with this milestone
-[Extended functionality issues](https://github.com/DIT113-V22/group-05/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Extended+functionality%22)
+[Extended Functionality Issues](https://github.com/DIT113-V22/group-05/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Extended+functionality%22)
