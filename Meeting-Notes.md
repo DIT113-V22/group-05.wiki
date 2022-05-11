@@ -1,4 +1,4 @@
-## Entry 9
+## 📝Entry 9
 Date: 2022-05-09
 Attendance: Albin, Erik, Liam, Sepehr, Ossian, Felix
 
@@ -16,7 +16,7 @@ Erik and Sepehr will work on trying to implement Sepehrs code for the menu on Tu
 
  Notes: Erik Lindmaa
 
-## Entry 8
+## 📝Entry 8
 Date: 2022-05-02
 Attendance: Albin, Erik, Liam, Sepehr, Ossian, Felix
 
@@ -42,7 +42,7 @@ Infrared sensors on each side of the car. He has a difficulty adding the ultraso
 
  Notes: Albin Karlsson
 
-## Entry 7
+## 📝Entry 7
 date: 2022-04-27
 -all participate
 
@@ -57,7 +57,7 @@ Decided on a color scheme is below
 
 ![firefox_Kjt21KEni0](https://user-images.githubusercontent.com/101330774/166686718-0f8e0281-d114-4a1d-861b-510f17fffbc4.png)
 
-## Entry 6
+## 📝Entry 6
 Date: 2022-04-25
 
 ##### Agenda
@@ -78,7 +78,7 @@ Present: Albin, Erik, Liam, Sepehr, Ossian, Felix
 
  Notes: Erik Lindmaa
 
-## Entry 5 
+## 📝Entry 5 
 
 Present: Albin, Erik, Liam, Sepehr, Ossian
 Agenda: 
@@ -94,7 +94,7 @@ Agenda:
 
  Notes: Albin Karlsson 
 
-## Entry: 04
+## 📝Entry: 04
 Date: 2022-04-14
 ##### Agenda
 - Attendance
@@ -110,7 +110,7 @@ Date: 2022-04-14
 - 'Basic obstacle avoidance' and a majority of 'car control' milestone should be done by the 21st. 
 - Optional meeting on the 19th to work together at campus.
 
-## Entry: 03
+## 📝Entry: 03
 Date: 2022-04-05
 ##### Agenda
 - Attendance
@@ -124,7 +124,7 @@ Date: 2022-04-05
 - TA meeting plan
 	- Created a couple slides for the meeting
 
-## Entry: 02
+## 📝Entry: 02
 Date: 2022-04-04
 ##### Agenda
 - Attendance
@@ -143,7 +143,7 @@ Date: 2022-04-04
 - Meeting online Tuesday 1pm
 	- Start working on obstacle avoidance assignment
 
-## Entry: 01
+## 📝Entry: 01
 Date: 2022-03-30  
 Agenda: Creating the Milestones  
 Attendance: Albin, Liam, Felix, Sepehr, Erik  
