@@ -9,3 +9,6 @@ The system will have a customized map for the car to drive on. It will contain a
 ## Non-functional requirements
 - The new map shall compile equally fast as the previous map 
 
+
+Issues related to this milestone:
+https://github.com/DIT113-V22/group-05/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Customized+environement+%22
