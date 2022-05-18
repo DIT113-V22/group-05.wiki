@@ -1,3 +1,28 @@
+## 📝Entry 11
+Date: 2022-05-18
+
+Attendance: Albin, Erik, Liam, Sepehr, Ossian, Felix, Maja Linder(TA), Alexandre Rancati-Palmer(TA), Leila Bencheikh(TA)
+ 
+**Presentation:**
+
+We showed the new map, its autonomous cars and the new speedometer.
+We briefly discussed the issues with presenting over zoom.
+We showed the improved emergency contact with general quality of life improvements.
+We mentioned the new use of ultrasonic sensors instead of lasers.
+We also discussed our plans of merging and implementing the design changes made in the prior week and improving upon the email and phone features, fixing bugs and ensuring a viable product is complete by the end of the project.
+
+**Discussion:**
+
+Leila pointed out the git functional requirements were for the most part not did not related to the system enough and that there should be diagrams both on a high level like use case diagrams but also more technical diagrams. Both types should be found in the wiki.
+
+**Final words and advice:**
+
+It is stressed that documentation is the cornerstone of any good project and that we will be judged just as much on it as the actual program. And most of the template already exists in what has been done thus far.
+It was suggested that we would show some of this documentation in the next meeting.
+
+
+Notes: Ossian
+
 ## 📝Entry 10
 Date: 2022-05-11
 
@@ -18,6 +43,8 @@ Alexandre advised adding and expanding on user registration as the current desig
 
 Overall the work thus far was considered very good, although alexandre stresses the use of concrete terminology and avoidance of assumptions in all things.
 In regards to the lag issue no extensive help can be offered but the advice is to limit the intake of data from the vehicle for when it is needed and look out for possible memory leaks.
+
+Notes: Ossian
 
 ## 📝Entry 9
 Date: 2022-05-09
