@@ -1,5 +1,5 @@
 ## Summary
-When the emulated car is heading towards a collision, it will stop automatically. 
+When the car is heading towards a collision, it will stop automatically. 
 ## Functional requirements
 - The car shall stop within a predefined distance from the object.
 - The car must stop without fail every time.
