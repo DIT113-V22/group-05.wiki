@@ -7,7 +7,7 @@ The car will automatically avoid obstacles appearing on the current path while k
 - The system will be able to register a collision when it occurs.
 - The car shall be able to avoid obstacles that are moving towards the sides of the car.
 ## Non-functional requirements
-- after the car has made a swerve right or left to avoid an object the angle of the car will return back to moving forward or backwards exactly depending on if the car avoided going backwards or going forwards.
+- The car shall be able to automatically revert to the angle it was originally going in before it avoided an incoming object.
 - The car shall respond to incoming moving objects by moving out of the way within 1 second.
 - The car shall continue to move forward for a second or two to ensure it has avoided the sensed the object, coming in from the sides.
 
