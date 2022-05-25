@@ -9,3 +9,5 @@ The will be able to follow another moving car at a set distance. If the moving c
 - The car shall maintain a predefined distance behind the car that it is following.
 - The car shall never be closer more than 3 meters to the car that it is following.
 ## Issues connected with this milestone
+
+Issues were never created for this milestone due to lack of resources.
