@@ -16,4 +16,4 @@ The car will be able to move forward, backwards, left and right and be able to s
 for each command.
 - The apps animations and feedback shall respond to user input within 50ms of user input.
 ## Issues connected with this milestone
-https://github.com/DIT113-V22/group-05/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Car+Control%22
+[Car Control Issues](https://github.com/DIT113-V22/group-05/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Car+Control%22)
