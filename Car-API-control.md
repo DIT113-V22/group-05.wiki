@@ -5,8 +5,8 @@ The car will be able to move forward, backwards, left and right and be able to s
 - The system shall allow the user to drive the car “Left”, “Right”, “Forward”, “Backwards”, and “Stop” on button presses.
 - The system shall allow the user to drive the car “Left”, “Right”, “Forward”, “Backwards” using a joystick.
 - The system shall be able to connect through the android app to the simulated car.
-- The GUI shall provide the user with functionality to drive the car.
 - The system shall provide the user with a graphical interface for controlling the car.
+- The GUI shall provide the user with functionality to drive the car.
 
 ## Non-functional requirements
 - The system shall respond to a movement command within one second.
