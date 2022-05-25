@@ -12,8 +12,8 @@ The car will be able to move forward, backwards, left and right and be able to s
 
 ## Non-functional requirements
 - The system shall respond to a movement command within one second.
-- The system shall have smooth transitions between different commands.
 - The system shall be able to communicate through the android app to the emulated car in less than a second 
 for each command.
+- The apps animations and feedback shall respond to user input within 50ms of user input.
 ## Issues connected with this milestone
 https://github.com/DIT113-V22/group-05/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Car+Control%22
