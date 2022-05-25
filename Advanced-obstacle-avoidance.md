@@ -4,7 +4,7 @@ The car will automatically avoid obstacles appearing on the current path while k
 - The car shall be able to move backwards automatically and swerve either left or right when an object is coming towards the car. 
 - The system shall be able to register obstacles within 23 centimeters using the ultrasonic sensors.
 - when the car angle is changed greatly in under a second it will register as a big collision
-- The system will be able to register when a collision occurs. 
+- The system will be able to register a collision when it occurs.
 ## Non-functional requirements
 - after the car has made a swerve right or left to avoid an object the angle of the car will return back to moving forward or backwards exactly depending on if the car avoided going backwards or going forwards.
 - The car shall respond to incoming moving objects by moving out of the way within 1 second.
