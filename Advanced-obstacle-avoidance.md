@@ -9,9 +9,7 @@ The car will automatically avoid obstacles appearing on the current path while k
 ## Non-functional requirements
 - after the car has made a swerve right or left to avoid an object the angle of the car will return back to moving forward or backwards exactly depending on if the car avoided going backwards or going forwards.
 - The car shall respond to incoming moving objects by moving out of the way within 1 second.
-- When the car no longer senses an incoming object from the sides it will continue to move forward for a second or two to ensure it has avoided the object.
-
-
+- The car shall continue to move forward for a second or two to ensure it has avoided the sensed the object, coming in from the sides.
 
 ## Issues connected with this milestone
 [Advanced Obstacle Avoidance Issues](https://github.com/DIT113-V22/group-05/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Advanced+obstacle+avoidance%22)
