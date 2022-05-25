@@ -3,6 +3,7 @@ The UI (android app) will have a camera feed added to it. The camera feed will g
 ## Functional requirements
 - The car shall send a camera feed to the app.
 - The app shall display the camera feed from the car.
+- The camera feed shall have colors.
 ## Non-functional requirements
 - The system shall provide the user with a low latency (within 200ms) video feed.
 - The camera feed in the app must be large enough to see where the car is driving on most modern smartphones (>4.5" screen size). 
