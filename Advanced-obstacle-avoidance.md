@@ -2,7 +2,8 @@
 The car will automatically avoid obstacles appearing on the current path while keeping as close as possible to the set route towards the target Destination. It will also avoid incoming objects from inside.
 ## Functional requirements
 - The car shall be able to move backwards automatically and swerve either left or right when an object is coming towards the car. 
-- when the car ultrasonic sensors register a obstacle in 23 centimeters.
+- The system shall be able to register obstacles within 23 centimeters using the ultrasonic sensors.
+
 - when the car angle is changed greatly in under a second it will register as a big collision
 ## Non-functional requirements
 - after the car has made a swerve right or left to avoid an object the angle of the car will return back to moving forward or backwards exactly depending on if the car avoided going backwards or going forwards.
