@@ -4,7 +4,7 @@
 * [Tools for developers](https://github.com/DIT113-V22/group-05/wiki/Tools-for-developers)
   * [MacOS](https://github.com/DIT113-V22/group-05/wiki/Guidance-for-MacOS)
   * [Windows](https://github.com/DIT113-V22/group-05/wiki/Windows-setup)
-## The project
+## The Project
 * [Milestones](https://github.com/DIT113-V22/group-05/wiki/Milestones)
   * [Basic obstacle avoidance](https://github.com/DIT113-V22/group-05/wiki/Basic-obstacle-avoidance)
   * [Moderate obstacle avoidance](https://github.com/DIT113-V22/group-05/wiki/Moderate-obstacle-avoidance)
