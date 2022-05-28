@@ -14,7 +14,6 @@ As a user I want driving my car virtually to be quick and responsive, without me
 - The system shall allow the user to drive the car “Right” using a joystick.
 - The system shall allow the user to drive the car “Left” using a joystick.
 - The system shall allow the user to stop the car using a joystick. 
-- The system shall allow the user to disable the avoidance system.
 
 ## Non-functional requirements
 - The system shall respond to a movement command within one second.
