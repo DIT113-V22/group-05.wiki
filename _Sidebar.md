@@ -17,4 +17,10 @@
   * [Live camera feed](https://github.com/DIT113-V22/group-05/wiki/Live-camera-feed)
   * [Following another car](https://github.com/DIT113-V22/group-05/wiki/Following-another-car)
   * [Cleanup and documentation](https://github.com/DIT113-V22/group-05/wiki/Clean-up-and-documentation)
+
+
+## Software Architecture 
+
+* [Description of the software architecture](https://github.com/DIT113-V22/group-05/wiki/Software-Architecture)
 * [License](https://github.com/DIT112-V21/group-05/wiki/License)
+
