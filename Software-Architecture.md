@@ -18,5 +18,5 @@ The major parts of the Android application are the following:
 
 * The DataBaseHelper class contains the logic for adding and removing emergency contacts to the implemented SQlite database. This is also the class the builds the currently used local database.
 
-* The JoystickView contains the logic and visuals for the implemented joystick that the user uses to control the car. 
+* The JoystickView contains the logic and visuals for the implemented joystick that the user uses to control the car on the user GUI. 
 
