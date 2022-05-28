@@ -1,4 +1,5 @@
 * [Project milestones](https://github.com/DIT113-V22/group-05/wiki/Milestones)
+***
   * [Basic obstacle avoidance](https://github.com/DIT113-V22/group-05/wiki/Basic-obstacle-avoidance)
   * [Moderate obstacle avoidance](https://github.com/DIT113-V22/group-05/wiki/Moderate-obstacle-avoidance)
   * [Advanced obstacle avoidance](https://github.com/DIT113-V22/group-05/wiki/Advanced-obstacle-avoidance)
