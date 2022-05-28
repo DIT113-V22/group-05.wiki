@@ -56,3 +56,4 @@ Locate your project and navigate to the mods folder
 ```
 ### Step 2
 Inside this folder you will find a file called ReadMe.txt. Follow the steps outlined in this file to get started with running the project!
+***
