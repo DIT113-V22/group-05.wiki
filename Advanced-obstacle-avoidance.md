@@ -1,5 +1,9 @@
 ## Summary
 The car will automatically avoid obstacles appearing on the current path while keeping as close as possible to the set route towards the target Destination. It will also avoid incoming objects from inside.
+
+*Use cas scenario for this milestone:*
+
+As a user I want to be safe regardless of situation, and know the car can handle any possible accident and keep me safe if i cannot.
 ## Functional requirements
 - The car shall be able to move backwards automatically and swerve either left or right when an object is coming towards the car. 
 - The system shall be able to register obstacles within 23 centimeters using the ultrasonic sensors.
