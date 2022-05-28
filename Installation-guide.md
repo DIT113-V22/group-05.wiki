@@ -10,4 +10,5 @@ This guide describes how to install all software needed to run the program, and 
 ### Install
 - [SMCE](https://github.com/ItJustWorksTM/smce-gd/wiki)
 - [Android Studio](https://developer.android.com/studio/install)
+- [Mosquitto broker]https://mosquitto.org/download/
 ***
