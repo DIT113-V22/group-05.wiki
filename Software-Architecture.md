@@ -14,4 +14,9 @@ The major parts of the Android application are the following:
 
 * The fragments directory contain the classes for the side menu. Within this menu we handle the registration and login functionality of the user. From this view the user also can access the added and emergency contacts, and they can be removed if the user wishes to do so. 
 
-* The Model package contains the 
+* The Model package contains the the classes for constructing a user of the application, and an emergency contact.
+
+* The DataBaseHelper class contains the logic for adding and removing emergency contacts to the implemented SQlite database. This is also the class the builds the currently used local database.
+
+* The JoystickView contains the logic and visuals for the implemented joystick that the user uses to control the car. 
+
