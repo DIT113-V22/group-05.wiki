@@ -43,6 +43,7 @@ Make sure that you have an Android emulator installed. Information on how to ins
 To run the application press the green play button
 ![image](https://user-images.githubusercontent.com/78107177/170819131-b484299b-ec9f-4865-a046-7127e979b7e5.png)
 
+
 ## Mosquitto
 After downloading and installing Eclipse Mosquitto follow the steps found in README-windows.txt in the chosen program directory.
 ***
