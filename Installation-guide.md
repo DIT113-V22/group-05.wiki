@@ -39,8 +39,6 @@ Make sure that you have an Android emulator installed. Information on how to ins
 
 - [Android Emulator](https://developer.android.com/studio/run/emulator?gclid=CjwKCAjwkMeUBhBuEiwA4hpqEIKlOnwRPdcSde9d68vmJJlLSF3HWHhrzcTITKNc6CG1fkWv0ecWtBoCgBUQAvD_BwE&gclsrc=aw.ds)
 
-***
-
 ### Step 6
 To run the application press the green play button
 
