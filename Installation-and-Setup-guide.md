@@ -63,4 +63,16 @@ Locate your project and navigate to the mods folder
 ```
 ### Step 2
 Inside this folder you will find a file called ReadMe.txt. Follow the steps outlined in this file to get started with running the project!
+### Step 3
+Find your SMCE folder. Click on the mods folder
+### Step 4
+Drag the "test.pck" file and drop it in the mods folder.
+### Step 5
+Run your SMCE Godot 
+### Step 6
+Start your profile and press on the top left corener ("=")
+### Step 7
+Select a new world called "test/Test". 
+### Step 8
+
 ***
