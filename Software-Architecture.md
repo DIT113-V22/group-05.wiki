@@ -20,3 +20,9 @@ The major parts of the Android application are the following:
 
 * The JoystickView contains the logic and visuals for the implemented joystick that the user uses to control the car on the user GUI. 
 
+
+Use case diagram:
+
+![User case diagram drawio](https://user-images.githubusercontent.com/78107177/170840008-4c12bffe-f131-4a6a-93e3-4bc9966d6f86.png)
+
+
