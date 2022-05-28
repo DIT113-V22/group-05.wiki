@@ -73,6 +73,7 @@ Run your SMCE Godot
 Start your profile and press on the top left corener ("=")
 ### Step 7
 Select a new world called "test/Test". 
-### Step 8
+
+If you want more detailed instructions than step 1-7, please refer to the ReadMe file in the mods folder.
 
 ***
