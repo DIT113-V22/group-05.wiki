@@ -12,7 +12,7 @@ This guide describes how to install all software needed to run the program, and 
 - [Android Studio](https://developer.android.com/studio/install)
 - [Mosquitto broker](https://mosquitto.org/download/)
 ***
-## Clone & install dependencies
+## Clone project
 ### Step 1
 Go to the Github repository by following the link below.
 ```bash
