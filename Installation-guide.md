@@ -54,4 +54,4 @@ Locate your project and navigate to the mods folder
 ..\group-05\mods..
 ```
 ### Step 2
-Inside this folder you will find a file called ReadMe.txt. Follow the steps outlined in this file to get startet withj running the project!
+Inside this folder you will find a file called ReadMe.txt. Follow the steps outlined in this file to get started with running the project!
