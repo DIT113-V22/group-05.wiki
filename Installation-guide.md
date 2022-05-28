@@ -19,3 +19,8 @@ Go to the Github repository by following the link below.
 https://github.com/DIT113-V22/group-05
 ```
 ***
+### Step 2
+Download the project from this link and unzip:
+
+![Zip file](![image](https://user-images.githubusercontent.com/78107177/170818598-0a07ab91-5ddb-4a38-b9b7-779263875cab.png))
+***
