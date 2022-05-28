@@ -1,1 +1,17 @@
-in progress
+**MQTT (MQ Telemetry Transport)**
+
+The communication between the android application is happening through the MQTT broker. We both publish and subscribe to topics in both the Arduino sketch and in the android application. Within the application we have the MqttClient class that handles most of the communication on the app side. Some of the logic will also be found in the MainActivity class within the android application.
+
+**Smartcar.ino**
+
+Within this file we have most of the logic dealing with our features such as the obstacle avoidance, collision detection and other metrics connected to the smart car. In this file we are constructing the different sensors used such as the ultrasonic sensors and the gyroscope. The ultrasonic sensors are used to decide on distances to other objects such as trees and other moving vehicles. We also have a last will method within the Arduino sketch that decides on how the car will behave in case we loose connection to the app.
+
+**Android Application**
+
+The major parts of the Android application are the following:
+
+* The MainActivity class: Much of the logic on the application class is defined within this class since it is the main screen of the application, and is therefore the screen the user is interacting with most of the time. It contains the logic for the popup screen when a collision occurs and the functionality for calling and messaging the an added emergency contact.
+
+* The fragments directory contain the classes for the side menu. Within this menu we handle the registration and login functionality of the user. From this view the user also can access the added and emergency contacts, and they can be removed if the user wishes to do so. 
+
+* The Model package contains the 
