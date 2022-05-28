@@ -1,5 +1,10 @@
 ## Summary
 The car will be able to move forward, backwards, turn left and right and be able to stop. It will also be controlled through the android app. The android app will have the corresponding buttons for the four types of movement and one to stop the car. 
+
+*Use case scenario for this milestone:*
+
+As a user I want driving my car virtually to be quick and responsive, without me having to worry about stuttering and being able to drive just as well with the app as i would in real life if not better.
+
 ## Functional requirements
 - The system shall be able to connect through the android app to the simulated car.
 - The system shall provide a way of controlling the car directly through the emulator.
@@ -9,7 +14,7 @@ The car will be able to move forward, backwards, turn left and right and be able
 - The system shall allow the user to drive the car “Right” using a joystick.
 - The system shall allow the user to drive the car “Left” using a joystick.
 - The system shall allow the user to stop the car using a joystick. 
-- The system wil allow the user to disable the avoidance system.
+- The system shall allow the user to disable the avoidance system.
 
 ## Non-functional requirements
 - The system shall respond to a movement command within one second.
