@@ -43,6 +43,12 @@ Make sure that you have an Android emulator installed. Information on how to ins
 To run the application press the green play button
 
 ![image](https://user-images.githubusercontent.com/78107177/170819131-b484299b-ec9f-4865-a046-7127e979b7e5.png)
+
+### Step 7
+You should now see the start screen of the app
+
+![image](https://user-images.githubusercontent.com/78107177/170834692-e0e66b88-61ab-4757-9acc-06003798ad9b.png)
+
 ***
 
 ## Mosquitto
