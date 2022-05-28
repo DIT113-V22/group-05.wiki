@@ -12,3 +12,15 @@ This guide describes how to install all software needed to run the program, and 
 - [Android Studio](https://developer.android.com/studio/install)
 - [Mosquitto broker](https://mosquitto.org/download/)
 ***
+## Clone & install dependencies
+### Step 1
+Go to the Github repository by following the link below.
+```bash
+https://github.com/DIT112-V21/group-07
+```
+***
+### Step 2
+Download and unzip the file
+
+![Zip file](https://i.postimg.cc/W3pmJrCr/zip-download.jpg)
+***
