@@ -2,7 +2,7 @@ First follow the steps for the user installation:
 
 - [User installation](https://github.com/DIT113-V22/group-05/wiki/Installation-and-Setup-guide)
 
-In addition to the user installation you need to follow the steps for configuring SMCE.
+In addition to the user installation you need to follow the steps below for configuring SMCE for either Windows or Mac.
 
 - [MacOS](https://github.com/DIT113-V22/group-05/wiki/Guidance-for-MacOS)
 - [Windows](https://github.com/DIT113-V22/group-05/wiki/Windows-setup)
