@@ -1,4 +1,4 @@
-Source: https://github.com/DIT112-V21/group-07/wiki/Guidance-for-MacOS
+- [Source](https://github.com/DIT112-V21/group-07/wiki/Guidance-for-MacOS)
 
 #### WARNING: SMCE is only tested on Big-Sur
 
