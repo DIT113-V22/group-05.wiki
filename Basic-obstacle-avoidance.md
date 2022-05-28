@@ -1,5 +1,9 @@
 ## Summary
-When the car is heading towards a collision, it will stop automatically. 
+When the car is heading towards a collision, it will stop automatically.
+
+*Use case scenario for this milestone:*
+As a user I want to know that my car will stop to avoid a crash and that myself, my belongings and my passengers will be unharmed. 
+
 ## Functional requirements
 - The car shall stop within a predefined distance from the object.
 - The car must stop without fail every time.
