@@ -17,4 +17,4 @@
   * [Live camera feed](https://github.com/DIT113-V22/group-05/wiki/Live-camera-feed)
   * [Following another car](https://github.com/DIT113-V22/group-05/wiki/Following-another-car)
   * [Cleanup and documentation](https://github.com/DIT113-V22/group-05/wiki/Clean-up-and-documentation)
-* [License](https://github.com/DIT112-V21/group-07/wiki/License)
+* [License](https://github.com/DIT112-V21/group-05/wiki/License)
