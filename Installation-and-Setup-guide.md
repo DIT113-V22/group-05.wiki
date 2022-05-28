@@ -1,6 +1,6 @@
-To be able to run the application and operate in a virtual environment you need SMCE and Android Studio. With these softwares you will be able to run the Arduino sketch within the virtual SMCE environment. 
+To be able to run the application and operate in a virtual environment you need SMCE and Android Studio. With these software's you will be able to run the Arduino sketch within the virtual SMCE environment. 
 
-This guide describes how to install all software needed to run the program, and how to control the simulated car. The three software's needed are SMCE, Android Studio and a Mosquitto broker.
+This guide describes how to install all software needed to run the program, and how to control the emulated car. The three software's needed are SMCE, Android Studio and a Mosquitto broker.
 
 ***
 ### Download links for needed software
