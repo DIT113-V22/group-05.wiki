@@ -2,7 +2,7 @@ First follow the steps for the user installation:
 
 - [User installation](https://github.com/DIT113-V22/group-05/wiki/Installation-and-Setup-guide)
 
-To be able to run the application and operate in a virtual environment you need SMCE and Android Studio.
+In addition to the user installation you need to follow the steps for configuring SMCE.
 
 - [MacOS](https://github.com/DIT113-V22/group-05/wiki/Guidance-for-MacOS)
 - [Windows](https://github.com/DIT113-V22/group-05/wiki/Windows-setup)
