@@ -1,5 +1,10 @@
 ## Summary
 The system will avoid objects by backing up or moving forward meaning it can avoid moving objects to an extent.
+
+*Use case scenario for this milestone:*
+
+As a user I want to be safe from incoming collisions, whether from the front or back. I don't want anyone or anything hitting my car. So I want the inbuilt system to at least give me enough time to react to such events.
+
 ## Functional requirements
 - The car shall be able to back up when an object gets too close.
 - The car shall be able to drive forwards when an object getting too close.
