@@ -1,4 +1,4 @@
-Source: https://github.com/ItJustWorksTM/smce-gd/wiki/Windows-setup
+- [Source](https://github.com/DIT113-V22/group-05/wiki/Windows-setup)
 
 ### WARNING: SMCE has not been tested on Windows < 10
 
