@@ -34,5 +34,9 @@ Select the Android icon and click on "Ok".
 
 ![image](https://user-images.githubusercontent.com/78107177/170818792-ad1dc559-403e-4798-b821-0d2fcef57bea.png)
 
+### Step 5
+Make sure that you have an Android emulator installed. Information on how to install the emulator can be found here:
+
+- [Android Emulator](https://developer.android.com/studio/run/emulator?gclid=CjwKCAjwkMeUBhBuEiwA4hpqEIKlOnwRPdcSde9d68vmJJlLSF3HWHhrzcTITKNc6CG1fkWv0ecWtBoCgBUQAvD_BwE&gclsrc=aw.ds)
 
 ***
