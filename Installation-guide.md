@@ -18,7 +18,7 @@ Go to the Github repository by following the link below.
 ```bash
 https://github.com/DIT113-V22/group-05
 ```
-***
+
 ### Step 2
 Download the project from this link and unzip:
 
