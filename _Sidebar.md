@@ -22,5 +22,5 @@
 ## Software Architecture 
 
 * [Description of the software architecture](https://github.com/DIT113-V22/group-05/wiki/Software-Architecture)
-* [License](https://github.com/DIT112-V21/group-05/wiki/License)
+* [License](https://github.com/DIT113-V22/group-05/wiki/License)
 
